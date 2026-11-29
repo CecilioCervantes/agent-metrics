@@ -513,8 +513,11 @@ def get_daily_time_goals(report_date):
 
     # Sunday
     elif weekday == 6:
-        #return 8.25, 2.0, 0.75, None, "08:15"
-        return 5.0, 1.0, 0.75, None, "09:00"
+        # return 5.0, 1.0, 0.75, None, "09:00"  # Regular Sunday
+
+        # Temporary Thanksgiving schedule
+        wrap_limit = 1.75 if is_commercial else 1.0
+        return 9.5, 2 + 20/60, wrap_limit, 4.5, "08:15"
 
 
 
