@@ -502,7 +502,8 @@ def get_daily_time_goals(report_date):
     # Friday
     elif weekday == 4:
         wrap_limit = 1.5 if is_commercial else 0.75
-        goal_time = 8 if is_prime else 7.5
+        # goal_time = 8 if is_prime else 7.5
+        goal_time = 8.0  # Temporary schedule: +30 min
         return goal_time, 2.0, wrap_limit, 3.5, "08:15"
 
     # Saturday
